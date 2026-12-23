@@ -176,7 +176,7 @@ function render(){
     row.parentNode.insertBefore(w,row);
     const dl=document.createElement("button");dl.className="dl";dl.textContent="Elimina";
     dl.dataset.a="del2";dl.dataset.col=col;dl.dataset.id=id;
-    if(row.dataset.mid){w.style.background="linear-gradient(to right,#2e8b57 50%,#c0392b 50%)";const mv=document.createElement("span");mv.className="mv";mv.textContent=cur==="metro"?"Da comprare ➜":"Metro ➜";w.append(mv)}
+    if(row.dataset.mid||row.dataset.kid){w.style.background="linear-gradient(to right,#2e8b57 50%,#c0392b 50%)";const mv=document.createElement("span");mv.className="mv";mv.textContent=row.dataset.kid?"Collega ➜":cur==="metro"?"Da comprare ➜":"Metro ➜";w.append(mv)}
     w.append(dl,row);
   });
 }
